@@ -18,3 +18,5 @@ questions.html
 /matrix.txt
 .DS_Store
 docs/*.pptx
+.temporary
+

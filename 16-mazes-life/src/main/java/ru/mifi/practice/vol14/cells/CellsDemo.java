@@ -6,12 +6,26 @@ import ru.mifi.practice.vol14.life.GoL;
 import java.io.PrintStream;
 import java.util.Comparator;
 
-/** Детерминированные кадры для лекции: вывод можно перенаправить в текстовый файл. */
+/**
+ * Детерминированные кадры для лекции: вывод можно перенаправить в текстовый файл.
+ */
 public final class CellsDemo {
-    private CellsDemo() { }
+    private CellsDemo() {
+    }
 
     public static void main(String[] args) {
-        run(args, System.out);
+        final String[] lArgs;
+        if (args.length == 0) {
+            lArgs = new String[]{
+                "rule",
+                "110",
+                "30",
+                "10"
+            };
+        } else {
+            lArgs = args;
+        }
+        run(lArgs, System.out);
     }
 
     public static void run(String[] args, PrintStream out) {

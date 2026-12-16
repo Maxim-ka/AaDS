@@ -23,10 +23,13 @@ public final class CellsGifDemo {
     private CellsGifDemo() { }
 
     public static void main(String[] args) throws IOException {
+        final String directoryName;
         if (args.length != 1) {
-            throw new IllegalArgumentException("Команда: CellsGifDemo <каталог GIF>");
+            directoryName = "/Users/pastor/sync/repositories/github/BasePractice/AaDS/.temporary";
+        } else {
+            directoryName = args[0];
         }
-        Path directory = Files.createDirectories(Path.of(args[0]));
+        Path directory = Files.createDirectories(Path.of(directoryName));
         for (int rule : List.of(30, 90, 110)) {
             writeRule(directory, rule);
         }
